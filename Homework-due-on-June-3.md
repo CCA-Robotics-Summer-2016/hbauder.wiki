@@ -58,15 +58,16 @@ It seemed to work fine.  My left wheel turned forward first, then backward.
 Code I used:
 
 `
-     letsTry SomeText (toSeeIfThis WillFormatCorrectly)
-     hey (it Worked!) //please excuse this at the beginning of each code block, 
-     //I'll remove it later if I figure out how.
-     /*
-     * Using Arduino to control half an H-bridge and one motor
-     * 
-     * This program corresponds to the schematic here:
-     * http://teachmetomake.com/wordpress/arduino-tutorial-h-bridge#Controlling_the_H-bridge_from_an_Arduino
-     */
+
+      letsTry SomeText (toSeeIfThis WillFormatCorrectly)
+      hey (it Worked!) //please excuse this at the beginning of each code block, 
+      //I'll remove it later if I figure out how.
+      /*
+      * Using Arduino to control half an H-bridge and one motor
+      * 
+      * This program corresponds to the schematic here:
+      * http://teachmetomake.com/wordpress/arduino-tutorial-h-bridge#Controlling_the_H-bridge_from_an_Arduino
+      */
  
      // Control pins for the left half of the H-bridge
      // The "const" keyword prevents these variables from changing
