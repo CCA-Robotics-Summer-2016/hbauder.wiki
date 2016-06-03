@@ -2,7 +2,8 @@
 
 This is the example Code from the HW assignment:
 
-`/*
+`
+/*
  * Using Arduino to control half an H-bridge and one motor
  * 
  * This program corresponds to the schematic here:
@@ -44,14 +45,16 @@ This is the example Code from the HW assignment:
    analogWrite (enable1, 128); 
    delay (2000); // wait for humans to enjoy the motor turning
  
- }`
+ }
+`
 
 It seemed to work fine.  My left wheel turned forward first, then backward.
 
 ## Second Code Test
 Code I used:
 
-`/*
+`
+/*
  * Using Arduino to control half an H-bridge and one motor
  * 
  * This program corresponds to the schematic here:
@@ -123,7 +126,8 @@ Code I used:
    analogWrite (enable2, 128); 
    delay (2000); // wait for humans to enjoy the motor turning
  
- }`
+ }
+`
 
 Both wheels turned, but I forgot to put in a stop for the left wheel, while the right wheel was testing. D'oh!
 I went back and fixed it!
@@ -131,7 +135,8 @@ Then I found I had forgot to put in the Stop for the Right Wheel! Oi vey!
 I fixed it.
 Here's the code:
 
-`/*
+`
+/*
  * Using Arduino to control half an H-bridge and one motor
  * 
  * This program corresponds to the schematic here:
@@ -216,7 +221,8 @@ Here's the code:
    delay (2000);
    //end Right wheel test
  
- }`
+ }
+`
 
 Fortunately, both motors seem to be turning in the same direction from the beginning.  Yay!
 
@@ -224,7 +230,8 @@ I did double check the code for the right wheel by copy-and-pasting the setup an
 
 This is the code I used for that (after I fixed it)
 
-`/*
+`
+/*
  * Using Arduino to control half an H-bridge and one motor
  * 
  * This program corresponds to the schematic here:
@@ -282,13 +289,15 @@ This is the code I used for that (after I fixed it)
    delay (2000);
    //end Right wheel test
  
- }`
+ }
+`
 
 ## Final Assignment/Challenge
 
 Here's the code:
 
-`/*Modified for the last bit of homework for june 2 2016:
+`
+/*Modified for the last bit of homework for june 2 2016:
  * 
  * Forward for 2 seconds
  * Left for half a second
@@ -398,7 +407,8 @@ Here's the code:
    delay (100); 
    // end of sequence
    
- }`
+ }
+`
 
 [put results of practical test here]
 
