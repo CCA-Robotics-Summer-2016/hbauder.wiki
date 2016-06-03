@@ -415,7 +415,7 @@ Here's the code:
       }
 `
 
-{put results of practical test here}
+Well, it works.  I don't know how well, it goes, or if it does what I want it to, but it moves.
 
 ### Things I learned
 1. Check your Code! 
