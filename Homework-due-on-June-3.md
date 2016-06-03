@@ -56,9 +56,6 @@ Code I used:
 
 `
 
-      letsTry SomeText (toSeeIfThis WillFormatCorrectly)
-      hey (it Worked!) //please excuse this at the beginning of each code block, 
-      //I'll remove it later if I figure out how.
       /*
       * Using Arduino to control half an H-bridge and one motor
       * 
