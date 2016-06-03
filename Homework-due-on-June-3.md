@@ -58,79 +58,82 @@ It seemed to work fine.  My left wheel turned forward first, then backward.
 Code I used:
 
 `
-/*
- * Using Arduino to control half an H-bridge and one motor
- * 
- * This program corresponds to the schematic here:
- * http://teachmetomake.com/wordpress/arduino-tutorial-h-bridge#Controlling_the_H-bridge_from_an_Arduino
- */
+     letsTry SomeText (toSeeIfThis WillFormatCorrectly)
+     hey (it Worked!) //please excuse this at the beginning of each code block, 
+     //I'll remove it later if I figure out how.
+     /*
+     * Using Arduino to control half an H-bridge and one motor
+     * 
+     * This program corresponds to the schematic here:
+     * http://teachmetomake.com/wordpress/arduino-tutorial-h-bridge#Controlling_the_H-bridge_from_an_Arduino
+     */
  
- // Control pins for the left half of the H-bridge
- // The "const" keyword prevents these variables from changing
- const int enable1 = 6; // PWM pin for speed control
- const int in1 = 4;
- const int in2 = 2;
+     // Control pins for the left half of the H-bridge
+     // The "const" keyword prevents these variables from changing
+     const int enable1 = 6; // PWM pin for speed control
+     const int in1 = 4;
+     const int in2 = 2;
 
- // Control pins for the right half of the H-bridge
- // The "const" keyword prevents these variables from changing
- const int enable2 = 9; // PWM pin for speed control
- const int in3 = 8;
- const int in4 = 7;
+     // Control pins for the right half of the H-bridge
+     // The "const" keyword prevents these variables from changing
+     const int enable2 = 9; // PWM pin for speed control
+     const int in3 = 8;
+     const int in4 = 7;
  
- void setup () {
-   pinMode( enable1, OUTPUT);
-   pinMode( in1, OUTPUT);
-   pinMode( in2, OUTPUT);
-   pinMode( enable2, OUTPUT);
-   pinMode( in3, OUTPUT);
-   pinMode( in4, OUTPUT);
-   Serial.begin(9600);
- }
+     void setup () {
+        pinMode( enable1, OUTPUT);
+        pinMode( in1, OUTPUT);
+        pinMode( in2, OUTPUT);
+        pinMode( enable2, OUTPUT);
+        pinMode( in3, OUTPUT);
+        pinMode( in4, OUTPUT);
+        Serial.begin(9600);
+     }
  
- void loop () {
+     void loop () {
  
-   Serial.print("Motor full speed in one direction");
-   digitalWrite (in1, HIGH);
-   digitalWrite (in2, LOW);
-   digitalWrite (enable1, HIGH);
-   delay (2000); // wait for humans to enjoy the motor turning
+        Serial.print("Motor full speed in one direction");
+        digitalWrite (in1, HIGH);
+        digitalWrite (in2, LOW);
+        digitalWrite (enable1, HIGH);
+        delay (2000); // wait for humans to enjoy the motor turning
  
-   Serial.print("Turning motor off");
-   digitalWrite (enable1, LOW);
-   // let the motor coast to a stop
-   // and for humans to notice it
-   delay (2000);
+        Serial.print("Turning motor off");
+        digitalWrite (enable1, LOW);
+        // let the motor coast to a stop
+        // and for humans to notice it
+        delay (2000);
  
-   Serial.print("Motor half speed in the other direction");
-   digitalWrite (in1, LOW);
-   digitalWrite (in2, HIGH);
-   // this might be too slow. 
-   //If motor doesn't turn, use a bigger number
-   analogWrite (enable1, 128); 
-   delay (2000); // wait for humans to enjoy the motor turning
+        Serial.print("Motor half speed in the other direction");
+        digitalWrite (in1, LOW);
+        digitalWrite (in2, HIGH);
+        // this might be too slow. 
+        //If motor doesn't turn, use a bigger number
+        analogWrite (enable1, 128); 
+        delay (2000); // wait for humans to enjoy the motor turning
 
-   Serial.print("Motor full speed in one direction");
-   digitalWrite (in3, HIGH);
-   digitalWrite (in4, LOW);
-   digitalWrite (enable2, HIGH);
-   delay (2000); // wait for humans to enjoy the motor turning
-
-    Serial.print("Turning motor off");
-   digitalWrite (enable2, LOW);
-   // let the motor coast to a stop
-   // and for humans to notice it
-   delay (2000);
+        Serial.print("Motor full speed in one direction");
+        digitalWrite (in3, HIGH);
+        digitalWrite (in4, LOW);
+        digitalWrite (enable2, HIGH);
+        delay (2000); // wait for humans to enjoy the motor turning
+ 
+        Serial.print("Turning motor off");
+        digitalWrite (enable2, LOW);
+        // let the motor coast to a stop
+        // and for humans to notice it
+        delay (2000);
 
    
-   Serial.print("Motor half speed in the other direction");
-   digitalWrite (in3, LOW);
-   digitalWrite (in4, HIGH);
-   // this might be too slow. 
-   //If motor doesn't turn, use a bigger number
-   analogWrite (enable2, 128); 
-   delay (2000); // wait for humans to enjoy the motor turning
+        Serial.print("Motor half speed in the other direction");
+        digitalWrite (in3, LOW);
+        digitalWrite (in4, HIGH);
+        // this might be too slow. 
+        //If motor doesn't turn, use a bigger number
+        analogWrite (enable2, 128); 
+        delay (2000); // wait for humans to enjoy the motor turning
  
- }
+     }
 `
 
 Both wheels turned, but I forgot to put in a stop for the left wheel, while the right wheel was testing. D'oh!
