@@ -3,11 +3,11 @@
 This is the example Code from the HW assignment:
 
 `   
-     // Control pins for the left half of the H-bridge
-     // The "const" keyword prevents these variables from changing
-     const int enable1 = 6; // PWM pin for speed control
-     const int in1 = 4;
-     const int in2 = 2;
+      // Control pins for the left half of the H-bridge
+      // The "const" keyword prevents these variables from changing
+      const int enable1 = 6; // PWM pin for speed control
+      const int in1 = 4;
+      const int in2 = 2;
  
      void setup () {
         pinMode( enable1, OUTPUT);
