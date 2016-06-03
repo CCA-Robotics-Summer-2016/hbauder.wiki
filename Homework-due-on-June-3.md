@@ -3,7 +3,7 @@
 This is the example Code from the HW assignment:
 
 `   
-      letsTrySomeText(toSeeIfThisWillFormatCorrectly)
+      letsTry SomeText (toSeeIfThis WillFormatCorrectly)
       /*
       * Using Arduino to control half an H-bridge and one motor
       * 
