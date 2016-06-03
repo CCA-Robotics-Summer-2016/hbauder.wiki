@@ -2,8 +2,7 @@
 
 This is the example Code from the HW assignment:
 
-`   
-    
+`       
      letsTry SomeText (toSeeIfThis WillFormatCorrectly)
      hey (it Worked!) //please excuse this at the beginning of each code block, 
      //I'll remove it later if I figure out how.
