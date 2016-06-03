@@ -3,13 +3,6 @@
 This is the example Code from the HW assignment:
 
 `
-/*
- * Using Arduino to control half an H-bridge and one motor
- * 
- * This program corresponds to the schematic here:
- * http://teachmetomake.com/wordpress/arduino-tutorial-h-bridge#Controlling_the_H-bridge_from_an_Arduino
- */
- 
  // Control pins for the left half of the H-bridge
  // The "const" keyword prevents these variables from changing
  const int enable1 = 6; // PWM pin for speed control
