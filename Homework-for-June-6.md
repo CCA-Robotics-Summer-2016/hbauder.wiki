@@ -99,13 +99,13 @@ Two things you learned that interested you
 Two things that confused you OR two questions that you had after reading
 
 * none, really.  I just thought it was cool.
-*
+* ditto above
 
 8.Choose Your Own: #2 Adafruit TSL2561 Digital Luminosity/Lux/Light Sensor Breakout
 
 Two things you learned that interested you
 
-* This sensor is that it contains both infrared and full spectrum diodes.
+* This sensor is one that contains both infrared and full spectrum diodes.
 * 
 
 Two things that confused you OR two questions that you had after reading
@@ -117,13 +117,14 @@ Two things that confused you OR two questions that you had after reading
 
 Two things you learned that interested you
 
-* 
+* clarified what exactly "void" is used for
 * 
 
 Two things that confused you OR two questions that you had after reading
 
-* 
-* 
+* This still doesn't tell me how to find out what the conventions are for using an extant function with #n arguments, e.g. 
+  "for (i = 0; i < 5; i++){}" This takes 3 arguments, but how do I know that it *does* take 3 arguments? How do I know what order to put them in to get it to do what I need it to?  
+* Where do I find this information?
 
 10.Arduino Stepper Motors
 
