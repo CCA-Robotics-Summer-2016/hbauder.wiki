@@ -1,18 +1,28 @@
 ## The Light-Seeking Robot
 
 What I wanted to happen:
+ For it to find light and go toward it.
 
 What really happened:
+It just kinda headed left-ish no matter what.
 
 What might be some reasons for the difference between the desired behavior and the observed behavior:
+there wasn't really any difference in the ambient light areas.
 
 How might I test each of those reasons to confirm whether it was, in fact, the cause or not:
+Turn some of the lights on/off in the room.
 
-Video of the Robot{link}
+Video of the Robot:
+
+[This Is Only A Test](https://youtu.be/R74FLIjFO1Y)
 
 ## Ultrasonic Distance Measuring Sensor
 
-The Most Helpful Tutorial I Found {link}
+Hey it works!
+
+The Most Helpful Tutorial I Found:
+
+[Michael's Tutorial](http://teachmetomake.com/wordpress/hc-sr04-ultrasonic-rangefinder-arduino-example#codesyntax_1) worked just fine for me.
 
 ## Reading Assignment Responses
 
@@ -118,7 +128,7 @@ Two things that confused you OR two questions that you had after reading
 Two things you learned that interested you
 
 * clarified what exactly "void" is used for
-* 
+* can't think of anything else
 
 Two things that confused you OR two questions that you had after reading
 
@@ -142,10 +152,10 @@ Two things that confused you OR two questions that you had after reading
 
 Two things you learned that interested you
 
-* 
-* 
+* Capacitors are like bonus mini-batteries, so the lights don't dim when you start the vacuum cleaner.
+* Making the servo follow the knob position is fairly simple and seems endlessly useful.
 
 Two things that confused you OR two questions that you had after reading
 
-* 
-* 
+* None, seems fairly straightforward.
+* ditto above
