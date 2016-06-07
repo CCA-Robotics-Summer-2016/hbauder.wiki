@@ -130,13 +130,13 @@ Two things that confused you OR two questions that you had after reading
 
 Two things you learned that interested you
 
-* 
-* 
+* Useful for some precise rotations/angles
+* turns at a specific speed
 
 Two things that confused you OR two questions that you had after reading
 
-* 
-* 
+* Seems fairly straightforward.
+* ditto above
 
 11.Arduino Servo Motors
 
